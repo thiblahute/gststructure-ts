@@ -41,7 +41,7 @@
   "homepage": "https://github.com/thiblahute/gststructure-ts#readme",
   "devDependencies": {
     "prettier": "^3.8.3",
-    "typescript": "^5.0.0",
+    "typescript": "^6.0.3",
     "vitest": "^2.0.0"
   }
 }
